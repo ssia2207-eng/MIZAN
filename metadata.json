@@ -1,0 +1,6 @@
+{
+  "name": "MIZAN",
+  "description": "Plateforme juridique algérienne de bibliothèque, recherche académique, dictionnaire trilingue et centre d'étude (Arabe, Français, Anglais).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
